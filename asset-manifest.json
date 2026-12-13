@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.7f822d45.css",
-    "main.js": "/static/js/main.faaf6b58.js",
+    "main.js": "/static/js/main.0639acb5.js",
     "static/media/Rectified Flow.pdf": "/static/media/Rectified Flow.9a006410ea9df16e5df2.pdf",
     "static/media/Safety.png": "/static/media/Safety.4f52cad92f27c2a3d285.png",
     "static/media/First Responder's Smart Badge.pdf": "/static/media/First Responder's Smart Badge.11d60541c1f418070c6d.pdf",
@@ -23,7 +23,6 @@
     "static/media/Locks-1.png": "/static/media/Locks-1.857e4122d3d095f8c6d7.png",
     "static/media/aws.png": "/static/media/aws.25a9d15a73775b6f8ec1.png",
     "static/media/BallBlast.png": "/static/media/BallBlast.6d8d63c594ac24e97fb4.png",
-    "static/media/html.png": "/static/media/html.87ec4ca091a507e14a7f.png",
     "static/media/React.png": "/static/media/React.73dbb5bcec516da82694.png",
     "static/media/python.png": "/static/media/python.f0c9d64775aac23759fe.png",
     "static/media/UCR.png": "/static/media/UCR.3dca199a7750ac4154c0.png",
@@ -33,26 +32,26 @@
     "static/media/NN.png": "/static/media/NN.ae0e9bfa40b69a70e7f1.png",
     "static/media/ubuntu_logo.png": "/static/media/ubuntu_logo.61659fc7382b430f1c66.png",
     "static/media/Nodejs.png": "/static/media/Nodejs.abfaef34ea49d0c7cd3c.png",
-    "static/media/css.png": "/static/media/css.0c2690a25c4bec03822a.png",
     "static/media/structurein.png": "/static/media/structurein.eb3d25b2dadca28681ba.png",
     "static/media/Django-Logo.png": "/static/media/Django-Logo.b47845d0ec1bdea99ef6.png",
-    "static/media/express.png": "/static/media/express.cca64e0f360897258ecb.png",
-    "static/media/Firebase.png": "/static/media/Firebase.2338cf09321ec0c15ac2.png",
     "static/media/RoBooks.png": "/static/media/RoBooks.f079c370d76f736a1f50.png",
     "static/media/uci_logo.jpg": "/static/media/uci_logo.67a04bf7b9cc6f8911e2.jpg",
     "static/media/ros-ros2.webp": "/static/media/ros-ros2.ba979eeaf3fbbda27b9e.webp",
     "static/media/gcp.webp": "/static/media/gcp.28c90bb13c06a880ac25.webp",
     "static/media/ADR_Engineers.png": "/static/media/ADR_Engineers.daa8fed1ca50629c9583.png",
-    "static/media/AWS-rc2.png": "/static/media/AWS-rc2.88867582be153ddc0007.png",
     "static/media/Sort.png": "/static/media/Sort.7f2d2b905e4ac178960a.png",
-    "static/media/dynamo_db-image.svg": "/static/media/dynamo_db-image.e4ac57300be26bc1e869bd0c9198c923.svg",
+    "static/media/docker.svg": "/static/media/docker.1d41320cb0101dbbc6fe182abd590263.svg",
+    "static/media/redhat.svg": "/static/media/redhat.03727f59964106e21f793e67e8efe18f.svg",
+    "static/media/azure.svg": "/static/media/azure.d8c693b62a434719420e95f8c65f3acd.svg",
     "static/media/next-js.svg": "/static/media/next-js.1b2b52c044b9dcea988e68b966864c5a.svg",
+    "static/media/gitlab.svg": "/static/media/gitlab.5a1c3c29a62a60d48bf876a38ee27c7b.svg",
+    "static/media/csharp.svg": "/static/media/csharp.4b8080ff785d7bd4f1b95178568e9ba1.svg",
     "index.html": "/index.html",
     "main.7f822d45.css.map": "/static/css/main.7f822d45.css.map",
-    "main.faaf6b58.js.map": "/static/js/main.faaf6b58.js.map"
+    "main.0639acb5.js.map": "/static/js/main.0639acb5.js.map"
   },
   "entrypoints": [
     "static/css/main.7f822d45.css",
-    "static/js/main.faaf6b58.js"
+    "static/js/main.0639acb5.js"
   ]
 }
