@@ -41,7 +41,7 @@ export default function Introduction() {
                     </motion.h1>
                     <motion.div variants={itemVariants} className="Divider" />
                     <motion.h2 variants={itemVariants} className="SubInfo">
-                        Programmer Analyst @ Boeing, MSCS, BS CSE @ UCI
+                        Software Developer @ Boeing, MSCS, BS CSE @ UCI
                     </motion.h2>
                     <motion.p variants={itemVariants} className="HeroDescription">
                         Passionate about software development, robotics, machine learning, and computer vision.

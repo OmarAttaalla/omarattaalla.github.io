@@ -14,7 +14,7 @@ const experience = [
             <LinkComponent
                 link={"https://www.boeing.com/"}
                 title={"Boeing"}
-                subtitle={"Programmer Analyst (December 2025 - Present)"}
+                subtitle={"Software Developer (December 2025 - Present)"}
                 description={[
 
                 ]}
